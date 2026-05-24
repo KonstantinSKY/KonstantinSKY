@@ -41,6 +41,17 @@ pipelines, and automation utilities.
 - I use Python when model tooling, data work, or fast iteration is the right tradeoff.
 - I have older but still useful background in QA automation, Selenium/Playwright, API testing, and Linux administration.
 
+## Favorite Technologies
+
+<p>
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white">
+  <img alt="WebAssembly" src="https://img.shields.io/badge/WASM-654FF0?style=for-the-badge&logo=webassembly&logoColor=white">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
+  <img alt="i3 window manager" src="https://img.shields.io/badge/i3-Window%20Manager-52C0FF?style=for-the-badge&logo=i3&logoColor=white">
+  <img alt="Solidity" src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white">
+  <img alt="OpenAI" src="https://img.shields.io/badge/OpenAI-111111?style=for-the-badge&logo=openai&logoColor=white">
+</p>
+
 ## Tech I Use Most Now
 
 ```text
