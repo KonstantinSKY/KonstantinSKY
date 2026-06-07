@@ -1,11 +1,13 @@
 # Konstantin Smolnikov
 
-Rust-focused software engineer working on AI tooling, Web3/DeFi systems,
-local-first agent infrastructure, and Linux automation.
+Rust-focused software engineer working on AI systems, runtime tooling,
+local-first infrastructure, Linux systems, and performance-minded backend
+engineering.
 
 I build practical systems where backend engineering meets developer workflows:
-async Rust services, CLI tools, WASM frontends, model tooling, blockchain/data
-pipelines, and automation utilities.
+async Rust services, CLI tools, model tooling, integration tests, local-first
+developer infrastructure, and automation that makes complex systems easier to
+validate.
 
 <p>
   <a href="https://www.linkedin.com/in/stan-sky/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Konstantin%20Smolnikov-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a>
@@ -15,18 +17,18 @@ pipelines, and automation utilities.
 
 ## Current Focus
 
+- AI systems: local model workflows, model tooling, runtime/debug utilities, and correctness-focused validation.
 - Rust systems: async services, CLIs, MCP servers, WASM runtimes, and durable local tooling.
-- AI engineering: local inference workflows, model conversion/export, RAG/MCP experiments, and voice automation.
-- Web3 and financial infrastructure: DeFi data collectors, Solidity prototypes, trading terminal architecture, and market data pipelines.
-- Linux-first automation: reproducible developer environments, shell/Rust utilities, and agent-assisted workflows.
+- Linux-first engineering: reproducible environments, build/debug workflows, shell/Rust utilities, and CI-minded checks.
+- Open-source contribution style: small scoped changes, explicit validation, and reviewable technical scope.
 
 ## Recent Work
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| AIX / aixdev | DB-first local orchestration runtime for agent work: projects, roles, docs, profiles, MCP tools, and agent launch configs. | Rust, SQLite, MCP, CLI tooling, integration tests |
-| [uzu](https://github.com/KonstantinSKY/uzu) | Public fork/contribution work around Mirai's high-performance AI inference engine for local/on-device model execution. | Rust, Metal, Python, TypeScript, Swift, model runtimes |
+| [uzu](https://github.com/KonstantinSKY/uzu) | Open-source contribution work in a Rust AI inference engine. Merged upstream Linux build fix: [trymirai/uzu#437](https://github.com/trymirai/uzu/pull/437). | Rust, Metal, Python, TypeScript, Swift, model runtimes |
 | [voice-ptt](https://github.com/KonstantinSKY/voice-ptt) | Low-latency push-to-talk dictation tool for Linux/macOS with Whisper transcription and text injection. | Rust, Tokio, CPAL, OpenAI Whisper, X11/macOS automation |
+| AIX / aixdev | DB-first local orchestration runtime for projects, roles, docs, profiles, MCP tools, and launch configs. | Rust, SQLite, MCP, CLI tooling, integration tests |
 | Trader SKY | Rust/WASM trading terminal with catalog snapshots, WebSocket routing, and market data storage. | Rust, Axum, WASM, WebSockets, FlatBuffers, Postgres, ClickHouse |
 | VeroID | Identity/lab project with local agent state and iOS-side experiments. | Rust/project tooling, iOS, agent workflow |
 | DeFiScan | Data collector around DeFi metadata, chain/platform sources, and external APIs. | Rust, Diesel, Postgres, reqwest, simd-json |
@@ -36,32 +38,33 @@ pipelines, and automation utilities.
 ## Engineering Profile
 
 - I prefer small, explicit systems over opaque frameworks.
-- I care about local-first tools, clear source-of-truth boundaries, and reproducible workflows.
+- I care about runtime behavior, local-first tools, clear source-of-truth boundaries, and reproducible workflows.
 - I use Rust when reliability, performance, or long-lived tooling matters.
 - I use Python when model tooling, data work, or fast iteration is the right tradeoff.
+- I value narrow PRs, local reproduction, focused tests, and reviewable technical scope.
 - I have older but still useful background in QA automation, Selenium/Playwright, API testing, and Linux administration.
 
 ## Favorite Technologies
 
 <p>
   <img alt="Rust" src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white">
-  <img alt="WebAssembly" src="https://img.shields.io/badge/WASM-654FF0?style=for-the-badge&logo=webassembly&logoColor=white">
+  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
   <img alt="Linux" src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black">
-  <img alt="i3 window manager" src="https://img.shields.io/badge/i3-Window%20Manager-52C0FF?style=for-the-badge&logo=i3&logoColor=white">
-  <img alt="Solidity" src="https://img.shields.io/badge/Solidity-363636?style=for-the-badge&logo=solidity&logoColor=white">
-  <img alt="OpenAI" src="https://img.shields.io/badge/OpenAI-111111?style=for-the-badge&logo=openai&logoColor=white">
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white">
+  <img alt="WebAssembly" src="https://img.shields.io/badge/WASM-654FF0?style=for-the-badge&logo=webassembly&logoColor=white">
+  <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black">
 </p>
 
 ## Tech I Use Most Now
 
 ```text
-Languages:      Rust, Python, TypeScript/JavaScript, Solidity, Bash
-AI/ML:          JAX, Transformers, Hugging Face, OpenAI APIs, Whisper, local inference
-Backend:        Tokio, Axum, Rocket, REST, WebSockets, MCP, serde
+Languages:      Rust, Python, Bash, TypeScript/JavaScript
+AI/ML:          Local inference, model tooling, JAX, Transformers, Hugging Face, Whisper, OpenAI APIs
+Backend:        Tokio, Axum, Rocket, REST, WebSockets, MCP, serde, integration tests
 Data:           SQLite, PostgreSQL, ClickHouse, Diesel, SQLx, FlatBuffers
-Web3:           Solidity, Hardhat, DeFi data APIs, chain metadata, smart-contract prototypes
 Frontend:       WASM, browser APIs, lightweight charts, Vue/React when needed
-Systems:        Linux, macOS, Docker, Git, shell automation, developer tooling
+Systems:        Linux, macOS, Docker, Git, shell automation, runtime/debug tooling
+Background:     Solidity, Hardhat, DeFi data APIs, QA automation, Playwright/Selenium
 ```
 
 ## Coding Profiles
