@@ -1,0 +1,17 @@
+# Local AI/agent workspace files
+AGENTS.md
+AGENT.md
+agent.md
+agents.md
+CLAUDE.md
+GEMINI.md
+CODEX.md
+*.local.md
+
+# Local scratch/context directories
+.codex/
+.claude/
+.aix/
+ai-local/
+scratch/
+tmp/
